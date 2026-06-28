@@ -1,2 +1,2 @@
 
-/* rev-1.17: refine module structure */
+/* rev-1.18: refine module structure */
