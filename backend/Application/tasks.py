@@ -1,2 +1,2 @@
 
-# rev-1.23: refine implementation
+# rev-1.24: refine implementation
