@@ -1,2 +1,2 @@
 
-<!-- rev-1.23: refine layout and section -->
+<!-- rev-1.24: refine layout and section -->
